@@ -1,0 +1,40 @@
+.tag {
+  display: grid;
+  justify-items: end;
+  min-width: 7.5rem;
+  padding: 0.35rem 0.75rem 0.4rem 1.1rem;
+}
+
+.price {
+  font-family: var(--font-price), sans-serif;
+  font-weight: 700;
+  font-size: 2rem;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.01em;
+}
+
+.yen {
+  font-size: 1.15rem;
+  margin-right: 0.08em;
+}
+
+.shipping {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+/* 棚の値札: 左端を切り欠いた黄色い札 */
+.cheapest {
+  background: var(--tag);
+  clip-path: polygon(0.6rem 0, 100% 0, 100% 100%, 0.6rem 100%, 0 50%);
+}
+
+.cheapest .shipping {
+  color: var(--ink);
+}

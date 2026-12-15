@@ -1,20 +1,29 @@
-# shop（仮）
+# ねふだ
+
 商品名で検索すると、複数のショッピングサイトの価格を並べ、選んだ商品の仕様の違いをスマホの中で動く AI が比較する Web アプリ。
 
+![画面](docs/screenshot.png)
+
 ## 制作情報
+
 - 制作期間: 2026-12-15 〜 （制作中）
-- 使った AI ツール: Claude Code（未定: 実装を担当するモデル）
+- 使った AI ツール: Claude Code
 - AI の役割と自分の役割:（自分: 方針の決定 / AI: 設計・実装・確認）
 
 ## 使い方
+
 （未定）
 
 ## 使っている技術
-- Next.js（TypeScript）、Vercel
+
+- Next.js 16（TypeScript）、Vercel
+- テスト: Vitest、整形: Prettier、lint: ESLint
 - 楽天市場 API、Yahoo!ショッピング API
-- WebLLM（ブラウザ内で動く AI）
+- WebLLM（ブラウザ内で動く AI）、モデルは Qwen3.5 2B
 
 ## 設計上の判断
+
 - 公開版は公式 API だけで動かす。スクレイピングは規約で禁止しているサイトが多いため、ローカル版だけに限る
 - 性能比較の AI はブラウザ内で動かす。サーバー代がかからず、検索内容が外に出ないため
+- AI の出力は JSON Schema で形を縛り、崩れた場合もコード側で読み取り直す。小さなモデルは出力が乱れやすいため
 - 詳しくは [DECISIONS.md](DECISIONS.md)

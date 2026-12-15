@@ -1,0 +1,180 @@
+.main {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 8rem;
+}
+
+.header {
+  margin-bottom: 1.25rem;
+}
+
+.logo {
+  margin: 0;
+  font-size: 1.6rem;
+  letter-spacing: 0.08em;
+}
+
+.lead {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+}
+
+.search {
+  display: flex;
+  border: 2px solid var(--ink);
+  background: var(--surface);
+}
+
+.search input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.85rem 1rem;
+  border: 0;
+  background: transparent;
+  font-size: 1.1rem;
+}
+
+.search input:focus-visible {
+  outline: none;
+}
+
+.search:focus-within {
+  outline: 3px solid var(--action);
+  outline-offset: 2px;
+}
+
+.search button {
+  padding: 0 1.75rem;
+  border: 0;
+  background: var(--ink);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.search button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.error {
+  color: var(--danger);
+}
+
+.results {
+  margin-top: 2rem;
+}
+
+.resultsHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+}
+
+.resultsHead h2 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.sourceError {
+  color: var(--danger);
+}
+
+.notice {
+  margin: 0.75rem 0 0;
+  padding: 0.6rem 0.9rem;
+  background: #fff8d6;
+  border-left: 4px solid var(--tag);
+  font-size: 0.875rem;
+}
+
+.hint,
+.empty {
+  margin: 0.75rem 0;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.compareBar {
+  position: fixed;
+  inset: auto 0 0;
+  background: var(--ink);
+  color: #fff;
+  padding: 0.75rem 1.25rem calc(0.75rem + env(safe-area-inset-bottom));
+}
+
+.compareInner {
+  max-width: 60rem;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  flex-wrap: wrap;
+}
+
+.compareInner p {
+  margin: 0;
+  font-weight: 700;
+}
+
+.compareNote {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 400;
+  opacity: 0.85;
+}
+
+.compareActions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.clear,
+.compareButton {
+  padding: 0.6rem 1rem;
+  border: 0;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.clear {
+  background: transparent;
+  color: #fff;
+  text-decoration: underline;
+}
+
+.compareButton {
+  background: var(--tag);
+  color: var(--ink);
+}
+
+.compareButton:disabled {
+  background: #6b7280;
+  color: #e5e7eb;
+  cursor: default;
+}
+
+.compareBar :focus-visible {
+  outline-color: var(--tag);
+}

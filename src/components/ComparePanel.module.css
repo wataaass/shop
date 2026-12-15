@@ -1,0 +1,103 @@
+.panel {
+  margin-top: 2.5rem;
+  padding: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  scroll-margin-top: 1rem;
+}
+
+.heading {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+}
+
+.loading p {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+  word-break: break-all;
+}
+
+.bar {
+  width: 100%;
+  height: 0.5rem;
+  accent-color: var(--action);
+}
+
+.error {
+  color: var(--danger);
+}
+
+.summary {
+  margin: 0 0 1.25rem;
+  max-width: 44em;
+  line-height: 1.8;
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+.table {
+  border-collapse: collapse;
+  min-width: 100%;
+  font-size: 0.9rem;
+}
+
+.table th,
+.table td {
+  padding: 0.6rem 0.8rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.table thead th {
+  min-width: 11rem;
+  max-width: 16rem;
+  font-weight: 400;
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+
+.table thead a {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.colMeta {
+  display: block;
+  margin-top: 0.3rem;
+  font-weight: 700;
+}
+
+.table tbody th {
+  white-space: nowrap;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.corner {
+  min-width: 6rem !important;
+}
+
+.unknown {
+  color: var(--muted);
+}
+
+.note {
+  margin: 1rem 0 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+@media (max-width: 640px) {
+  .panel {
+    padding: 1rem;
+    margin-inline: -1rem;
+    border-inline: 0;
+  }
+}
